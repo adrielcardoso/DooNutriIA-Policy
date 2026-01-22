@@ -130,8 +130,7 @@ Você é responsável por garantir que tem autorização para enviar conteúdos 
 ## 12. Contato do controlador
 
 **Controlador:** Dooweb  
-**E-mail de contato:** **[preencha um e-mail de suporte, ex.: suporte@dooweb.com.br]**  
-**Endereço:** **[opcional]**
+**E-mail de contato:** **odoopet@gmail.com**  
 
 ---
 
